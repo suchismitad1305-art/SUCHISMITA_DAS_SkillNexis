@@ -1,0 +1,31 @@
+{
+  "name": "Week 4 Capstone - Corporate Blue",
+  "dataColors": [
+    "#1F4E79",
+    "#2F75B5",
+    "#70AD47",
+    "#ED7D31",
+    "#A5A5A5",
+    "#8064A2"
+  ],
+  "background": "#F3F6FA",
+  "foreground": "#142D4E",
+  "tableAccent": "#1F4E79",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "color": {
+              "solid": {
+                "color": "#142D4E"
+              }
+            },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}

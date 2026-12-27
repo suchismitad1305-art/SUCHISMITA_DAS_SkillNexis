@@ -1,0 +1,13 @@
+// Import Dataset/cleaned_dataset.csv into Power BI.
+// Rename the imported table to: sales_data
+
+Total Sales = SUM(sales_data[Sales])
+Total Profit = SUM(sales_data[Profit])
+Total Units Sold = SUM(sales_data[Units Sold])
+Gross Sales = SUM(sales_data[Gross Sales])
+Total Discounts = SUM(sales_data[Discounts])
+Total COGS = SUM(sales_data[COGS])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+Discount Rate % = DIVIDE([Total Discounts], [Gross Sales], 0)
+Average Selling Price = DIVIDE([Total Sales], [Total Units Sold], 0)
+Sales YTD = TOTALYTD([Total Sales], sales_data[Date])
