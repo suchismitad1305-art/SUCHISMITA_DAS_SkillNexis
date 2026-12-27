@@ -1,0 +1,6 @@
+check,result
+Total rows,200
+Distinct order IDs,200
+Distinct customers,200
+Missing values (all columns),0
+Duplicate order IDs,0
