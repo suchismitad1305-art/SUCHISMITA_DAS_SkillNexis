@@ -1,0 +1,9 @@
+Week 3 Data Wrangling – Results
+
+Original records: 32
+Cleaned records: 30
+Columns after transformation: Duration, Date, Pulse, Maxpulse, Calories, Month, Calories_per_Minute, Workout_Intensity, Duration_Anomaly, Pulse_Maxpulse_Check
+Duration anomaly flags (>180 minutes): 1
+Pulse greater than Maxpulse flags: 1
+
+See cleaning_summary.csv for the full audit log and Visualizations/ for charts.

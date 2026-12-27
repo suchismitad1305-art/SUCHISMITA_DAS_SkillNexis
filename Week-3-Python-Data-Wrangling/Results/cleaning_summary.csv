@@ -1,0 +1,9 @@
+Cleaning step,Result
+Original rows,32.0
+Exact duplicate rows removed,1.0
+Rows removed due to missing/unparseable Date,1.0
+Missing Calories filled with median,2.0
+Final cleaned rows,30.0
+Median Calories used,300.0
+Duration anomaly flags,1.0
+Pulse > Maxpulse flags,1.0
